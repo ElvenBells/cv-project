@@ -1,0 +1,9 @@
+-r requirements.txt
+jupyter>=1.0
+pytest>=8.0
+ruff>=0.4
+black>=24.0
+mypy>=1.10
+nbqa>=1.8
+dvc>=3.0
+clearml>=1.14

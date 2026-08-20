@@ -1,0 +1,17 @@
+project:
+  name: cv-interview-project
+  seed: 42
+  log_level: INFO
+
+data:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+
+models_dir: models
+
+preprocessing:
+  target_size: [1280, 1280]
+  gaussian_blur_kernel: 5
+  canny_threshold1: 50
+  canny_threshold2: 150
