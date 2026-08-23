@@ -1,5 +1,5 @@
 project:
-  name: cv-interview-project
+  name: cv-project
   seed: 42
   log_level: INFO
 
